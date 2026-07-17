@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "name": "Ultraboost Light",
+    "category": "Running",
+    "price": 190,
+    "oldPrice": 220,
+    "badge": "Bestseller",
+    "desc": "Our lightest Ultraboost ever. The responsive Light BOOST midsole returns energy with every stride so you can run further and faster.",
+    "images": ["images/products/ub-black.jpg", "images/products/ub-grey.jpg", "images/products/ub-uncaged.jpg"]
+  },
+  {
+    "id": 2,
+    "name": "Ultraboost Mid",
+    "category": "Running",
+    "price": 200,
+    "oldPrice": 230,
+    "desc": "A mid-cut Ultraboost with a supportive Primeknit collar. BOOST cushioning keeps every kilometre comfortable, on road or trail.",
+    "images": ["images/products/ub-grey.jpg", "images/products/ub-uncaged.jpg", "images/products/ub-black.jpg"]
+  },
+  {
+    "id": 3,
+    "name": "EQT Bask ADV",
+    "category": "Running",
+    "price": 130,
+    "oldPrice": 160,
+    "desc": "Tech-inspired lines meet a supportive build. A breathable knit upper and bold 3-Stripes cage wrap your foot in modern comfort.",
+    "images": ["images/products/eqt.jpg", "images/products/ub-grey.jpg", "images/products/nmd-pink.jpg"]
+  },
+  {
+    "id": 4,
+    "name": "NMD_R1",
+    "category": "Running",
+    "price": 150,
+    "oldPrice": 180,
+    "badge": "New",
+    "desc": "Street-ready and future-facing. A Primeknit upper and BOOST cushioning with signature midsole plugs make it as bold as it is comfortable.",
+    "images": ["images/products/nmd-pink.jpg", "images/products/ub-black.jpg", "images/products/eqt.jpg"]
+  },
+  {
+    "id": 5,
+    "name": "Superstar",
+    "category": "Originals",
+    "price": 100,
+    "oldPrice": 120,
+    "badge": "Icon",
+    "desc": "The icon that went from the court to the street. A rubber shell toe and classic 3-Stripes make it timeless.",
+    "images": ["images/products/superstar-1.jpg", "images/products/superstar-3.jpg", "images/products/superstar-2.jpg"]
+  },
+  {
+    "id": 6,
+    "name": "Stan Smith",
+    "category": "Originals",
+    "price": 100,
+    "oldPrice": 115,
+    "desc": "Clean, green and endlessly wearable. A full-grain leather upper and perforated 3-Stripes define this tennis legend.",
+    "images": ["images/products/stansmith-pair.jpg", "images/products/stansmith-feet.jpg", "images/products/stansmith-macro.jpg"]
+  },
+  {
+    "id": 7,
+    "name": "Gazelle",
+    "category": "Originals",
+    "price": 110,
+    "oldPrice": 130,
+    "desc": "A retro trainer with a plush suede upper and a slim silhouette. Effortless everyday style that never goes out of fashion.",
+    "images": ["images/products/gazelle.jpg", "images/products/superstar-2.jpg", "images/products/superstar-4.jpg"]
+  },
+  {
+    "id": 8,
+    "name": "Superstar 82",
+    "category": "Originals",
+    "price": 120,
+    "oldPrice": 140,
+    "desc": "A premium take on the shell-toe classic. Off-white leather and gold detailing give this Superstar a vintage, worn-in feel.",
+    "images": ["images/products/superstar-2.jpg", "images/products/superstar-4.jpg", "images/products/superstar-3.jpg"]
+  },
+  {
+    "id": 9,
+    "name": "Stan Smith Recon",
+    "category": "Lifestyle",
+    "price": 110,
+    "oldPrice": 130,
+    "desc": "The Stan Smith rebuilt in premium leather with tonal 3-Stripes. A refined everyday sneaker made for the street.",
+    "images": ["images/products/stansmith-skate.jpg", "images/products/stansmith-feet.jpg", "images/products/stansmith-pair.jpg"]
+  },
+  {
+    "id": 10,
+    "name": "Ultraboost Uncaged",
+    "category": "Lifestyle",
+    "price": 180,
+    "oldPrice": 210,
+    "desc": "Ultraboost stripped back to its knit essentials. No cage, all comfort — a sock-like fit over responsive BOOST cushioning.",
+    "images": ["images/products/ub-uncaged.jpg", "images/products/ub-grey.jpg", "images/products/ub-black.jpg"]
+  },
+  {
+    "id": 11,
+    "name": "Superstar XLG",
+    "category": "Lifestyle",
+    "price": 120,
+    "oldPrice": 140,
+    "desc": "The Superstar reimagined with a chunky platform sole. A bold everyday look with the shell toe you know and love.",
+    "images": ["images/products/superstar-4.jpg", "images/products/superstar-1.jpg", "images/products/superstar-3.jpg"]
+  },
+  {
+    "id": 12,
+    "name": "Stan Smith Lux",
+    "category": "Lifestyle",
+    "price": 130,
+    "oldPrice": 150,
+    "desc": "A luxe Stan Smith crafted from soft, buttery leather with a navy heel. Understated style that goes with everything.",
+    "images": ["images/products/stansmith-feet.jpg", "images/products/stansmith-macro.jpg", "images/products/stansmith-pair.jpg"]
+  }
+]

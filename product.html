@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>adidas — Product Detail</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/products-data.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/product.js"></script>
+</head>
+<body>
+  <div class="mobile-overlay hidden" id="mobileOverlay"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">
+        <img src="images/icon-menu.svg" alt="">
+      </button>
+
+      <a href="index.html" class="logo">adidas</a>
+
+      <nav id="mobileNav" class="main-nav">
+        <button id="closeMenuBtn" class="icon-btn close-btn" aria-label="Close menu">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+        <a href="index.html?cat=All">Shop All</a>
+        <a href="index.html?cat=Running">Running</a>
+        <a href="index.html?cat=Originals">Originals</a>
+        <a href="index.html?cat=Lifestyle">Lifestyle</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="cart-container">
+          <button id="cartBtn" class="icon-btn cart-btn" aria-label="Cart">
+            <img src="images/icon-cart.svg" alt="">
+            <span id="cartBadge" class="cart-badge hidden">0</span>
+          </button>
+          <div id="cartDropdown" class="cart-dropdown hidden">
+            <h3>Cart</h3>
+            <div class="divider"></div>
+            <div id="cartContent" class="cart-content">
+              <p class="empty-msg">Your cart is empty.</p>
+            </div>
+          </div>
+        </div>
+        <img src="images/icon-user.svg" alt="Account" class="avatar">
+      </div>
+    </div>
+  </header>
+  
+  <a href="index.html" class="back-link">&larr; Back to shop</a>
+
+  <main class="product-container" id="productContainer">
+    <section class="gallery">
+      <div class="main-image-wrapper">
+        <button id="prevBtn" class="slider-btn prev mobile-only" aria-label="Previous">
+          <img src="images/icon-previous.svg" alt="">
+        </button>
+        <img src="" alt="Product" id="mainImg" class="main-image">
+        <button id="nextBtn" class="slider-btn next mobile-only" aria-label="Next">
+          <img src="images/icon-next.svg" alt="">
+        </button>
+      </div>
+      <div class="thumbnails desktop-only" id="thumbs"></div>
+    </section>
+
+    <section class="product-info">
+      <h4 class="company" id="pCategory"></h4>
+      <h1 class="title" id="pName"></h1>
+      <p class="description" id="pDesc"></p>
+
+      <div class="price-container">
+        <div class="price-main">
+          <span class="current-price" id="pPrice"></span>
+          <span class="discount" id="pDiscount"></span>
+        </div>
+        <span class="old-price" id="pOldPrice"></span>
+      </div>
+
+      <div class="actions">
+        <div class="quantity-selector">
+          <button id="minusBtn" aria-label="Decrease"><img src="images/icon-minus.svg" alt=""></button>
+          <span id="quantityDisplay">1</span>
+          <button id="plusBtn" aria-label="Increase"><img src="images/icon-plus.svg" alt=""></button>
+        </div>
+        <button id="addToCartBtn" class="add-to-cart">
+          <img src="images/icon-cart.svg" alt="" class="cart-icon-white"> Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden">
+    <div class="lightbox-content">
+      <button id="closeLightboxBtn" class="lightbox-close" aria-label="Close">
+        <img src="images/icon-close.svg" alt="">
+      </button>
+      <div class="main-image-wrapper">
+        <button id="lbPrevBtn" class="slider-btn prev" aria-label="Previous">
+          <img src="images/icon-previous.svg" alt="">
+        </button>
+        <img src="" alt="Product" id="lbMainImg" class="main-image">
+        <button id="lbNextBtn" class="slider-btn next" aria-label="Next">
+          <img src="images/icon-next.svg" alt="">
+        </button>
+      </div>
+      <div class="thumbnails" id="lbThumbs"></div>
+    </div>
+  </div>
+</body>
+</html>

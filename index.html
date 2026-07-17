@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>adidas — Shoes</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/products-data.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/shop.js"></script>
+</head>
+<body>
+  <div class="mobile-overlay hidden" id="mobileOverlay"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">
+        <img src="images/icon-menu.svg" alt="">
+      </button>
+
+      <a href="index.html" class="logo">adidas</a>
+
+      <nav id="mobileNav" class="main-nav">
+        <button id="closeMenuBtn" class="icon-btn close-btn" aria-label="Close menu">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+        <a href="index.html?cat=All">Shop All</a>
+        <a href="index.html?cat=Running">Running</a>
+        <a href="index.html?cat=Originals">Originals</a>
+        <a href="index.html?cat=Lifestyle">Lifestyle</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="cart-container">
+          <button id="cartBtn" class="icon-btn cart-btn" aria-label="Cart">
+            <img src="images/icon-cart.svg" alt="">
+            <span id="cartBadge" class="cart-badge hidden">0</span>
+          </button>
+          <div id="cartDropdown" class="cart-dropdown hidden">
+            <h3>Cart</h3>
+            <div class="divider"></div>
+            <div id="cartContent" class="cart-content">
+              <p class="empty-msg">Your cart is empty.</p>
+            </div>
+          </div>
+        </div>
+        <img src="images/icon-user.svg" alt="Account" class="avatar">
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-kicker">New Season Drop</p>
+      <h1>JUST RUN</h1>
+      <p class="hero-sub">Iconic Adidas footwear — built for the track, the court and the street.</p>
+      <a href="#shop" class="hero-btn">Shop the collection</a>
+    </div>
+  </section>
+
+  <main class="shop" id="shop">
+    <h2 class="section-title">Trending now</h2>
+    <div class="filter-bar" id="filterBar"><!-- category buttons injected here --></div>
+    <div class="product-grid" id="productGrid"><!-- product cards injected here --></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">adidas</span>
+    <nav class="footer-nav">
+      <a href="index.html?cat=Running">Running</a>
+      <a href="index.html?cat=Originals">Originals</a>
+      <a href="index.html?cat=Lifestyle">Lifestyle</a>
+    </nav>
+    <p class="footer-tagline">Just run</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>adidas — Checkout</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/products-data.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/checkout.js"></script>
+</head>
+<body>
+  <div class="mobile-overlay hidden" id="mobileOverlay"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">
+        <img src="images/icon-menu.svg" alt="">
+      </button>
+
+      <a href="index.html" class="logo">adidas</a>
+
+      <nav id="mobileNav" class="main-nav">
+        <button id="closeMenuBtn" class="icon-btn close-btn" aria-label="Close menu">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+        <a href="index.html?cat=All">Shop All</a>
+        <a href="index.html?cat=Running">Running</a>
+        <a href="index.html?cat=Originals">Originals</a>
+        <a href="index.html?cat=Lifestyle">Lifestyle</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="cart-container">
+          <button id="cartBtn" class="icon-btn cart-btn" aria-label="Cart">
+            <img src="images/icon-cart.svg" alt="">
+            <span id="cartBadge" class="cart-badge hidden">0</span>
+          </button>
+          <div id="cartDropdown" class="cart-dropdown hidden">
+            <h3>Cart</h3>
+            <div class="divider"></div>
+            <div id="cartContent" class="cart-content">
+              <p class="empty-msg">Your cart is empty.</p>
+            </div>
+          </div>
+        </div>
+        <img src="images/icon-user.svg" alt="Account" class="avatar">
+      </div>
+    </div>
+  </header>
+
+  <main class="checkout">
+    <h1 class="checkout-title">Checkout</h1>
+
+    <div class="checkout-grid" id="checkoutGrid">
+      <section class="order-summary">
+        <h2>Your order</h2>
+        <div id="orderItems"><!-- line items injected --></div>
+        <div class="summary-line grand">
+          <span>Total</span>
+          <span id="orderTotal">$0.00</span>
+        </div>
+      </section>
+
+      <section class="checkout-form-wrap">
+        <h2>Shipping &amp; payment</h2>
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <label class="field">Full name
+            <input type="text" name="name" autocomplete="name">
+            <span class="field-error"></span>
+          </label>
+          <label class="field">Email
+            <input type="email" name="email" autocomplete="email">
+            <span class="field-error"></span>
+          </label>
+          <label class="field">Address
+            <input type="text" name="address" autocomplete="street-address">
+            <span class="field-error"></span>
+          </label>
+          <div class="form-row">
+            <label class="field">City
+              <input type="text" name="city" autocomplete="address-level2">
+              <span class="field-error"></span>
+            </label>
+            <label class="field">ZIP
+              <input type="text" name="zip" inputmode="numeric" autocomplete="postal-code">
+              <span class="field-error"></span>
+            </label>
+          </div>
+          <label class="field">Card number
+            <input type="text" name="card" inputmode="numeric" placeholder="4242 4242 4242 4242" maxlength="19">
+            <span class="field-error"></span>
+          </label>
+          <button type="submit" class="place-order-btn">Place order</button>
+        </form>
+      </section>
+    </div>
+
+    <div class="confirmation hidden" id="confirmation">
+      <h2> Thank you for your order!</h2>
+      <p id="confirmationText"></p>
+      <a href="index.html" class="place-order-btn">Continue shopping</a>
+    </div>
+  </main>
+</body>
+</html>
